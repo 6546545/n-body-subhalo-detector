@@ -1,0 +1,56 @@
+---
+alwaysApply: true
+---
+# System Architecture
+
+## Pipeline
+
+1. Generate Milky Way potential model
+2. Simulate N-body system
+3. Inject subhalos
+4. Evolve using symplectic integrator
+5. Extract stellar phase-space snapshots
+6. Train ML detector
+7. Apply to Gaia data
+8. Evaluate statistical significance
+
+---
+
+## Simulation Module
+
+Components:
+- Gravitational solver (Barnes-Hut or direct N^2 for small scale)
+- Leapfrog integrator (symplectic)
+- NFW halo model
+- Subhalo mass spectrum generator
+
+---
+
+## ML Module
+
+### Phase-Space Encoder
+Input:
+- (x, y, z, vx, vy, vz)
+
+Architecture:
+- Transformer for tabular data
+OR
+- MLP + attention
+
+Output:
+- 256D embedding
+
+### Subhalo Detector
+Options:
+- Binary classifier (perturbed vs non-perturbed)
+- Density ratio estimator
+- Anomaly detection network
+
+---
+
+## Inference Mode
+
+- Freeze trained encoder.
+- Embed Gaia stars.
+- Compute anomaly score.
+- Map anomalies back to sky coordinates.

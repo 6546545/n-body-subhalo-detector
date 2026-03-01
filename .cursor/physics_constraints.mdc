@@ -1,0 +1,45 @@
+---
+alwaysApply: true
+---
+# Physics Constraints
+
+## 1. Gravity Model
+
+- Newtonian gravity assumed.
+- G must be explicitly defined.
+- No relativistic corrections unless specified.
+
+## 2. Dark Matter Halo
+
+Default profile:
+- Navarro-Frenk-White (NFW)
+
+Parameters:
+- Virial mass
+- Scale radius
+- Concentration parameter
+
+## 3. Subhalo Injection
+
+Mass range:
+- 10^6 to 10^9 solar masses
+
+Spatial distribution:
+- Follows host halo density profile.
+
+Velocity distribution:
+- Sampled from halo dispersion model.
+
+## 4. Integration Method
+
+- Leapfrog integrator required.
+- Energy drift < 1% over simulation.
+
+## 5. Units
+
+- kpc
+- km/s
+- Solar masses
+- Time in Gyr
+
+All conversions must be explicit.

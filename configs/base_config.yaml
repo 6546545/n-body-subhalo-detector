@@ -1,0 +1,30 @@
+# Base config — all values documented; units in simulation/constants.py
+# Dimensionless values (e.g. concentration) are explicitly documented in code.
+
+experiment:
+  name: subhalo_detector_v1
+  seed: 42
+  device: cuda
+
+simulation:
+  n_particles: 200000
+  halo_mass: 1e12
+  subhalo_count: 50
+  subhalo_mass_min: 1e6
+  subhalo_mass_max: 1e9
+  time_steps: 500
+  dt: 0.01
+
+model:
+  embedding_dim: 256
+  hidden_dim: 512
+  layers: 6
+
+training:
+  batch_size: 1024
+  epochs: 100
+  learning_rate: 1e-4
+  weight_decay: 1e-5
+
+inference:
+  anomaly_threshold: 0.95

@@ -1,0 +1,25 @@
+---
+alwaysApply: true
+---
+# Project Context
+
+Goal:
+Detect dark matter subhalo signatures in stellar phase-space
+data using ML models trained on N-body simulations.
+
+Primary Data:
+- Gaia stellar phase-space measurements.
+
+Core Concept:
+1. Simulate Milky Way-like halo.
+2. Inject dark matter subhalos.
+3. Evolve system forward in time.
+4. Train ML model to recognize subhalo-induced perturbations.
+5. Apply trained detector to Gaia data.
+
+Scientific Target:
+- Stellar stream perturbations.
+- Velocity dispersion anomalies.
+- Phase-space density fluctuations.
+
+This is a computational astrophysics + ML hybrid project.

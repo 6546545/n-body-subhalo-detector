@@ -1,0 +1,34 @@
+---
+alwaysApply: true
+---
+# Validation Protocol
+
+## Step 1: Simulation Validation
+
+- Verify energy conservation.
+- Compare halo profile to analytic NFW curve.
+- Confirm subhalo survival time.
+
+## Step 2: ML Validation
+
+- ROC-AUC > 0.8 on simulated test data.
+- Precision-recall curve reported.
+- Confusion matrix logged.
+
+## Step 3: Null Test
+
+- Run detector on pure halo simulation.
+- Confirm anomaly rate matches false positive expectation.
+
+## Step 4: Gaia Application
+
+- Apply detector to Gaia subset.
+- Map anomaly density across sky.
+- Perform Monte Carlo shuffle test.
+
+## Step 5: Statistical Significance
+
+Claim requires:
+- p-value < 0.01
+- Bootstrap confidence interval
+- Comparison with cosmological simulations.
