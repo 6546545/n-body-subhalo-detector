@@ -25,9 +25,10 @@ wheels/
 venv/
 ENV/
 
-# IDE
+# IDE / Cursor
 .idea/
 .vscode/
+.cursor/
 *.swp
 *.swo
 
